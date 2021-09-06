@@ -1,3 +1,3 @@
 Welcome to the MyLearningNote wiki!
 
-このページは学習メモ用です
+このページは低次元な学習メモ用です
