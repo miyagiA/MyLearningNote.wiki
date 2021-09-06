@@ -1,17 +1,22 @@
 ```c#
-float Threshold=chf("Threshold");
-//Get the vector with the points before and after
-v@vA=normalize(point(0, "P", @ptnum)-point(0, "P", @ptnum-1));
-v@vB=normalize(point(0, "P", @ptnum)-point(0, "P", @ptnum+1));
-//for start ansd ens Point
-if (@ptnum==0){v@vA=normalize(point(0, "P", @ptnum)-point(0, "P", @numpt-1));}
-else if (@ptnum==@numpt-1){v@vB=normalize(point(0, "P", @ptnum)-point(0, "P", 0));}
-//Absolute value of vector difference
-v@vC=abs(@vA+@vB);
-//Erase vertices when the difference is small
-if (@vC.x<Threshold && @vC.y<Threshold && @vC.z<Threshold){removepoint(0, @ptnum);}
+
+// int 変数名[]　= array(要素)；　とちょっと慣れろ！・・・おおむね似た書き方では通らない。 
+int num[]=array(1,2,3);　
+
+i@num2=num[2];　//想定通り３が返ってくる
+i@num3=num[3]; //要素数がはみ出ても０が表示される！　エラーにならない新設設計！？
+
+// Spreadsheet に表示される書き方の場合　　変数型[]@変数名; とこれも慣れろ！
+i[]@orthogonal_point;　
+
+//要素削除！　０は要素番号
+pop(@orthogonal_point,0);
+
+//要素追加！　
+push(@orthogonal_point,0)
+//要素追加！　を for でやる場合
+for(int i=0;i<@numpt-1;i++){push(@orthogonal_point,i)}
+
 ```
-```c#
-i[]@connected_pts=neighbours(0, @ptnum);
-```
-を使えばもっとよかった！
+push pop は　なんか全然慣れない感じだけど楽！　
+（配列名.pop(要素ID)の方が覚えやすいんだが・・・慣れろ！）
