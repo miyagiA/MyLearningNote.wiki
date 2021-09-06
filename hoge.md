@@ -1,4 +1,4 @@
-i@pId;
+`i@pId;
 float dist=1000000;
 vector myV=point(0,"P", @ptnum);
 
@@ -33,23 +33,25 @@ for(int i=0;i<@numpt-1;i++)
             }
     }
 }
-if(len(@orthogonal_point)>1)
+@lenp=len(@orthogonal_point);
+if(len(@orthogonal_point)>=2)
 {
-    float dist= abs(pt0-point(0,"P",0));
     int id=@orthogonal_point[0];
+    float dist= abs(pt0-point(0,"P",id));
+
     for(int i=1;i<len(@orthogonal_point)-1;i++)
     {
-        float dist2 = abs(pt0-point(0,"P",i));
-        push(@orthogonal_point,1000);
-        // if (dist > dist2)
-        // {
-        //         dist=dist2;
-        //         id=@orthogonal_point[i];
-        //          pop(@orthogonal_point,@orthogonal_point[0]);
-        // }
-        // else
-        // {
-        //     pop(@orthogonal_point,@orthogonal_point[i]);
-        // }
+        float dist2 = abs(pt0-point(0,"P",@orthogonal_point[i]));
+        if (dist > dist2)
+        {
+                dist=dist2;
+                id=@orthogonal_point[i];
+                pop(@orthogonal_point,@orthogonal_point[0]);
+        }
+        else
+        {
+            pop(@orthogonal_point,@orthogonal_point[i]);
+        }
     }
 }
+`
