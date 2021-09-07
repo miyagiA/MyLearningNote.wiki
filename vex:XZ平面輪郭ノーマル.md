@@ -18,6 +18,6 @@ vector dir=point(0,"P",@ptnum+1)-@P;
 if(@ptnum==@numpt){ dir=point(0,"P",0)-@P;}
 float val= dot(@N,normalize(dir));
 i@Convex=0;
-if(@val<0){i@Convex=1;}
+if(val<0){i@Convex=1;}
 
 ```
