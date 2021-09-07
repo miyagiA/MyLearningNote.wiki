@@ -15,3 +15,7 @@ if (@vC.x<Threshold && @vC.y<Threshold && @vC.z<Threshold){removepoint(0, @ptnum
 i[]@connected_pts=neighbours(0, @ptnum);
 ```
 を使えばもっとよかった！
+
+Facet SOP
+「Remove Inline Points」をチェック。
+でも消せるんだけど、少し余計な点が残るので自作した。
