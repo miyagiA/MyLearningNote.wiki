@@ -7,5 +7,6 @@
     * [[vex:編集中のコピー]]
     * [[vex:編集中のコピー2]]
     * [[vex:Group操作]]
+    * [[vex:attribute操作]]
   * [[python]]
 
