@@ -11,6 +11,17 @@ i@nbcount=neighbourcount(0,@ptnum);
 //ptnumとエッジを共有しているすべてのポイントの数
 ```
 
+### 距離的に最も近いポイント　
+```c#
+i@nrpt=nearpoint(1, v@P);
+//Wrangleの入力１番目のオブジェクトの各ポイントに最も近い、（同様にWranngleの）入力０番目オブジェクトのポイントの番号。
+
+//以下バリエーション。グループ指定も可能なようだ
+int  nearpoint(<geometry>geometry, vector pt)
+int  nearpoint(<geometry>geometry, vector pt, float maxdist)
+int  nearpoint(<geometry>geometry, string ptgroup, vector pt)
+int  nearpoint(<geometry>geometry, string ptgroup, vector pt, float maxdist)
+```
 ### 距離的に近くのポイント　（オブジェクトがselfの場合、値は自分のポイントも含む）
 ```c#
 i[]@nrp=nearpoints(0, v@P,1000);
