@@ -3,7 +3,7 @@
 ```c#
 i[]@nbp=neighbours(0, @ptnum);
 ```
-距離的に近くのポイント　
+距離的に近くのポイント　（オブジェクトがselfの場合、値は自分のポイントも含む）
 ```c#
 i[]@nrp=nearpoints(0, v@P,1000);
 i[]@nrp2=nearpoints(0, set(-2400,0,300),1000);
@@ -12,7 +12,11 @@ i[]@nrp2=nearpoints(0, set(-2400,0,300),1000);
 //v@P　としたので各ポイントの座標、別の座標なら多分、set(0,1,0)のように書く
 //最後に距離をfloatで。
 
-//グループ指定、ポイント最大数も指定できる
+i[]@nrp=nearpoints(0, v@P,10000,2);
+//ポイント最大数も指定できる　ここでは２個　
+//ちなみにオブジェクトがselfの場合、値は自分のポイントも含めて返してくるので、maxptが１だと@ptnum　の値しか返ってこない
+
+//以下バリエーション。グループ指定も可能なようだ
 int [] nearpoints(<geometry>geometry, vector pt, float maxdist)
 int [] nearpoints(<geometry>geometry, vector pt, float maxdist, int maxpts)
 int [] nearpoints(<geometry>geometry, string ptgroup, vector pt, float maxdist)
