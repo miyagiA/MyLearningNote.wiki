@@ -10,8 +10,10 @@ i[]@nrp=nearpoints(0, v@P,1000);
 //引数は、geometry（selfなら　0　でよい。）
 //v@P　としたので各ポイントの座標、別の座標なら多分、set(0,1,0)のように書く
 //最後に距離をfloatで。
-```　
+
 int [] nearpoints(<geometry>geometry, vector pt, float maxdist)
 int [] nearpoints(<geometry>geometry, vector pt, float maxdist, int maxpts)
 int [] nearpoints(<geometry>geometry, string ptgroup, vector pt, float maxdist)
 int [] nearpoints(<geometry>geometry, string ptgroup, vector pt, float maxdist, int maxpts)
+```
+
