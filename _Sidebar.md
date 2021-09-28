@@ -10,6 +10,7 @@
        * [[vex:編集中のコピー2]]
        * [[vex:Group操作]]
        * [[vex:Attribute操作]]
-       * [[vex:角度]]
+       * [[vex:角度]]      
+       * [[vex:point関数]]
   * [[python]]
 
