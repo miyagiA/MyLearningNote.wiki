@@ -1,4 +1,14 @@
-# ポイント
+## ポイントのアトリビュート値
+```c#
+v@nP= point(0,"P", @ptnum+1);
+//この例では、次のポイントIDの座標を　アトリビュートnPを作りそこに代入（あまり深い意味なし）
+@P　で自身の頂点座標を取得するのと比較すると、隣の頂点の情報をとるには、やや面倒な書き方をする必要があるのかもしれない。
+
+//　配列で取得する場合の必要性がイメージできていない。アトリビュートを文字列で指定する必要がある
+<type> point(<geometry>geometry, string attribute_name, int pointnumber)
+<type>[] point(<geometry>geometry, string attribute_name, int pointnumber)
+
+```
 ## 近くのポイント 
 ### 隣接ポイントの番号　
 ```c#
