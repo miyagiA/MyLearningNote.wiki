@@ -12,7 +12,6 @@
        * [[vex:Attribute操作]]
        * [[vex:角度]]      
        * [[vex:point関数]]
-         * [[近くのポイント]]
 
   * [[python]]
 
