@@ -1,4 +1,5 @@
 ## ポイントのアトリビュート値
+### アトリビュート　取得
 ```c#
 v@nP= point(0,"P", @ptnum+1);
 //この例では、次のポイントIDの座標を　アトリビュートnPを作りそこに代入（あまり深い意味なし）
@@ -9,6 +10,23 @@ v@nP= point(0,"P", @ptnum+1);
 <type>[] point(<geometry>geometry, string attribute_name, int pointnumber)
 
 ```
+### アトリビュート　セット
+```c#
+setpointattrib(0,"connect",pt,i);
+// selfジオメトリーの、　既存のアトリビュートconnectにアクセスする。書き換えるポイント対象ナンバーはptで、入力値はi
+
+for (int i=0; i<8;i++){
+   int pt=addpoint(0,set(0,0,0));
+   setpointattrib(0,"connect",pt,i);
+}
+//8個のポイントを原点に生成し、アトリビュートconnectに対して　０～７を割り振っている
+
+//valueは配列も受け付ける。また上の例ではモードを書いていないが、上書きや、加算乗算、MinMaxなどができるイメージ
+int  setpointattrib(int geohandle, string name, int point_num, <type>value, string mode="set")
+int  setpointattrib(int geohandle, string name, int point_num, <type>value[], string mode="set")
+```
+
+
 ## 近くのポイント 
 ### 隣接ポイントの番号　
 ```c#
