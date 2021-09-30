@@ -81,3 +81,15 @@ int  addpoint(int geohandle, int point_number)
 int  addpoint(int geohandle, vector pos)
 
 ```
+### ポリライン接続
+```c#
+int pts[]={0,10,20,30,40,60};
+addprim(0,"polyline",pts);
+//ラインを引きたいポイントの配列を準備。
+//ジオメトリ番号、　追加したいもののタイプ、今回は"polyline"を文字列で、次にポイントの配列を入力
+addprim(0,"polyline",0,30,45,55);
+//上のように４っつまでのポイントなら配列を作らずに指定することが可能
+//※その他、addprim　自身には"poly"をはじめ、複数のタイプを指定できる
+
+
+```
