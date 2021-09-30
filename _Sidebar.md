@@ -1,7 +1,9 @@
 * [[home]]
   * [[houdini]]
      * [[file path]]
-     * [[vex]]
+     * [[vexまとめ]]
+       * [[vex:point関数]]
+     * [[vexなぐりがき]]
        * [[vex:直線の中点を削除]]
        * [[vex:配列の操作]]
        * [[vex:最寄りの点　距離とID]]
@@ -11,7 +13,5 @@
        * [[vex:Group操作]]
        * [[vex:Attribute操作]]
        * [[vex:角度]]      
-       * [[vex:point関数]]
-
   * [[python]]
 
