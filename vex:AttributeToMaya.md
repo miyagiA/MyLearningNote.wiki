@@ -1,4 +1,10 @@
-## Detail Attribute Wrangle
+## As a premise
+need them ( v@P,v@Cd,v@N,v@Cd,f@Alpha )
+
+First, When outputting FBX(.fbx)
+
+## Continuous Wrangle
+### Detail Attribute Wrangle
 ```c#
 //---- uv to maya ------
 s@maya_uv_mapped_uv = "uv";
@@ -13,12 +19,12 @@ s@maya_colorset_mapped_Cd = "Cd";
 s@maya_colorset_name = "colorSet1";
 s@maya_colorset_current = "colorSet1";
 ```
-## Primitives Attribute Wrangle
+### Primitives Attribute Wrangle
 ```c#
 //---- normal to maya edge ------
 @maya_shading_group;
 ```
-## Verticse Attribute Wrangle
+### Verticse Attribute Wrangle
 ```c#
 //---- normal to maya edge ------
 i@maya_locked_normal = 1;
@@ -27,3 +33,9 @@ i@maya_locked_normal = 1;
 // ** to Maya softEdge... Normal Setting = [Vertices, 180, ByFaceArea]
 //i@maya_hard_edge = 0;
 ```
+## When outputting alembic(.abc)
+1. @Cd move to VertexAttribute from PointAttribute 
+2. SOP attribpromote 
+3. Setting [ OriginalName=Cd,OriginalClass=Point,NewClass=vertex,PromotionMethod=Mode ]
+
+※　Details are unclear, but this should be fine!
