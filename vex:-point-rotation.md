@@ -1,3 +1,6 @@
+# オブジェクトの前頂点を回転させて、ノーマルも回転させる
+## 角度を一律に与える場合
+
 ```c#
 //--- rot value ---
 float val=chf("val");
@@ -15,7 +18,6 @@ float Dv1=dot(Vn,V1);
 
 vector VDn=set(Dv0,Dv1,v@N.z);
 v@N=VDn;
-
 
 //--- rot  point position ---
 vector2 Vp=set(v@P.x,v@P.y);
