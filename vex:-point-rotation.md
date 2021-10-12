@@ -1,0 +1,29 @@
+---c#
+//--- rot value ---
+float val=chf("val");
+
+//--- to (x,y) and (-y,x) ---
+float Rx= cos(val);
+float Ry= sin(val);
+vector2 V0=set(Rx,Ry);
+vector2 V1=set(-Ry,Rx);
+
+//--- rot poinr normal ---
+vector2 Vn=set(v@N.x,v@N.y);
+float Dv0= dot(Vn,V0);
+float Dv1=dot(Vn,V1);
+
+vector VDn=set(Dv0,Dv1,v@N.z);
+v@N=VDn;
+
+
+//--- rot  point position ---
+vector2 Vp=set(v@P.x,v@P.y);
+float Dp0 = dot(Vn,V0);
+float Dp1 = dot(Vn,V1);
+vector VDp=set(Dp0,Dp1,v@P.z);
+v@P=VDp;
+
+//　normal is vector from "point".
+//  not vector from "wolrld center" or "object center".
+---
