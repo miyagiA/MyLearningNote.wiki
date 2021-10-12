@@ -4,6 +4,8 @@
      * [[vexまとめ]]
        * [[vex:point関数]]
        * [[vex:AttributeToMaya]]
+     * [[vex:sample]]
+       * [[vex: point rotation]]    
      * [[vexなぐりがき]]
        * [[vex:直線の中点を削除]]
        * [[vex:配列の操作]]
