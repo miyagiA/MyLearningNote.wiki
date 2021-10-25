@@ -30,7 +30,7 @@ v@P=VDp;
 //  not vector from "wolrld center" or "object center".
 ```
 
-# 回転軸に沿ってクオータニオンでのPoint座標回転
+### 回転軸に沿ってクオータニオンでのPoint座標回転
 ```c#
 float angle=radians(@Frame);
 //---set rotatin axsis---
