@@ -32,12 +32,20 @@ v@P=VDp;
 
 ### 回転軸に沿ってクオータニオンでのPoint座標回転
 ```c#
+//--- if offset x=2 ---
+vector offs=set(2,0,0);
+
+//--- rotation value ---
 float angle=radians(@Frame);
-//---set rotatin axsis---
+
+//---set rotatin axsis ---
 vector vect=v@N;
-//---get quaternion---
+
+//---get quaternion ---
 vector4 q=quaternion(angle,vect);
-//---set vector to position---
-vector v=qrotate(q,v@P);
+
+//---set vector to position ---
+vector pos=v@P-offs;
+vector v=qrotate(q,pos);
 v@P=v;
 ```
