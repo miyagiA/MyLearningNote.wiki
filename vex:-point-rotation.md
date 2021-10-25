@@ -29,3 +29,15 @@ v@P=VDp;
 //　normal is vector from "point".
 //  not vector from "wolrld center" or "object center".
 ```
+
+# 回転軸に沿ってクオータニオンでのPoint座標回転
+```c#
+float angle=radians(@Frame);
+//---set rotatin axsis---
+vector vect=v@N;
+//---get quaternion---
+vector4 q=quaternion(angle,vect);
+//---set vector to position---
+vector v=qrotate(q,v@P);
+v@P=v;
+```
