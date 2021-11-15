@@ -34,6 +34,8 @@ i@maya_locked_normal = 1;
 //i@maya_hard_edge = 0;
 ```
 ## When outputting alembic(.abc)
+### This format does not clamp vertex colors
+
 1. @Cd move to VertexAttribute from PointAttribute 
 2. So use this... SOP attribpromote 
 3. Set like this...Setting [ OriginalName=Cd,OriginalClass=Point,NewClass=vertex,PromotionMethod=Mode ]
