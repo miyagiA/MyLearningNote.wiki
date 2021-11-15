@@ -35,7 +35,7 @@ i@maya_locked_normal = 1;
 ```
 ## When outputting alembic(.abc)
 1. @Cd move to VertexAttribute from PointAttribute 
-2. SOP attribpromote 
-3. Setting [ OriginalName=Cd,OriginalClass=Point,NewClass=vertex,PromotionMethod=Mode ]
+2. So use this... SOP attribpromote 
+3. Set like this...Setting [ OriginalName=Cd,OriginalClass=Point,NewClass=vertex,PromotionMethod=Mode ]
 
 ※　Details are unclear, but this should be fine!
