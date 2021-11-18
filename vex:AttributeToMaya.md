@@ -41,6 +41,13 @@ i@maya_locked_normal = 1;
 3. Set like this...Setting [ OriginalName=Cd,OriginalClass=Point,NewClass=vertex,PromotionMethod=Mode ]
 
 ※　Details are unclear, but this should be fine!
+
 カラーを出したい場合頂点アトリビュートがCd[0]ではなくCd[r]とカラー認識されている必要がある。
-この場合は、上の用にカラー指定してから出力するか　v@Cd　のようなドフォルトでrgbとなっているアトリビュートに代入するのが良い。
-しかし、rgba４チャンネルを合成したい場合などは、上のように自分でつくらないと上手くいかない場合もあるかも？
+この場合は、下のVexの様にカラー指定してから出力するか　v@Cd　のようなドフォルトでrgbとなっているアトリビュートに代入するのが良い。
+rgba４チャンネルを合成したい場合などは、下のように自分でつくらないと上手くいかない場合もあるかも？
+```c#
+//---- point vec4 to color, In the case of name "rgba" ------
+addpointattrib(0,"rgba",{1,1,1,1},"color");
+vector4 pcolor=set(v@Cd.r,v@Cd.g,v@Cd.b,@Alpha);
+setpointattrib(0,"rgba",@ptnum,pcolor);
+```
