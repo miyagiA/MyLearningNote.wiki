@@ -30,7 +30,7 @@ v@P=VDp;
 //  not vector from "wolrld center" or "object center".
 ```
 
-### 回転軸に沿ってクオータニオンでのPoint座標回転
+### 頂点ノーマルを回転軸に沿ってクオータニオンでのPoint座標回転
 ```c#
 //--- if offset x=2 ---
 vector offs=set(2,0,0);
@@ -49,6 +49,7 @@ vector pos=v@P-offs;
 vector v=qrotate(q,pos);
 v@P=v;
 ```
+### ピボットと回転軸に沿ってクオータニオンでのPoint座標回転
 ```c#
 //--- rotation value ---
 float angle=radians(@Frame);
