@@ -81,8 +81,9 @@ vector pos=v@P-pivot;
 vector v=qrotate(q,pos);
 v@P=v;
 ```
-### 複数のピボットと回転軸に沿ってクオータニオンでのPoint座標回転
+### 複数のピボットと回転軸に沿ってクオータニオンでのPoint座標＆ノーマル回転
 ```c#
+//--- rotation value ---
 //--- rotation value ---
 float angle=radians(@Frame);
 //---set rotatin axsis ---
@@ -95,5 +96,10 @@ vector pivot=v@CdCnt;
 //---set vector to position ---
 vector pos=v@P-pivot;
 vector v=qrotate(q,pos);
+
+//---rot pos ---
 v@P=v+pivot;
+
+//---rot normal ---
+v@N=qrotate(q,v@N);
 ```
