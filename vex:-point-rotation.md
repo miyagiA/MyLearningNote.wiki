@@ -2,16 +2,16 @@
 ## 角度を一律に与える場合
 
 1.1 クーオータニオンの設定  
-     vector4 q=quaternion(回転量,回転軸);
+vector4 q=quaternion(回転量,回転軸);
 2.1 回転   
-     vector v=qrotate(q,頂点座標);
+vector v=qrotate(q,頂点座標);
 3.1 頂点座標に vを代入
-     頂点座標=v
+頂点座標=v
 
 2.2 ピボット毎にオフセットする場合
-     vector v=qrotate(q,頂点座標-ピボット座標);
+vector v=qrotate(q,頂点座標-ピボット座標);
 3.1 頂点座標に vを代入
-     頂点座標=v+ピボット座標
+頂点座標=v+ピボット座標
 
 
 ### Z軸回転のサンプル
@@ -68,14 +68,14 @@ v@P=v;
 //--- rotation value ---
 float angle=radians(@Frame);
 
-//---set rotatin pivot ---
-vector pivot= set(2,0,0);
-
 //---set rotatin axsis ---
 vector vect=set(0,0,1);
 
 //---get quaternion ---
 vector4 q=quaternion(angle,vect);
+
+//---set rotatin pivot ---
+vector pivot= set(2,0,0);
 
 //---set vector to position ---
 vector pos=v@P-pivot;
@@ -86,12 +86,13 @@ v@P=v;
 ```c#
 //--- rotation value ---
 float angle=radians(@Frame);
-//---set rotatin pivot ---
-vector pivot=v@CdCnt;
 //---set rotatin axsis ---
 vector vect=set(1,0,0);
 //---get quaternion ---
 vector4 q=quaternion(angle,vect);
+
+//---set rotatin pivot ---
+vector pivot=v@CdCnt;
 //---set vector to position ---
 vector pos=v@P-pivot;
 vector v=qrotate(q,pos);
