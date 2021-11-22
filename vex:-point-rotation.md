@@ -1,4 +1,4 @@
-# オブジェクトの前頂点を回転させて、ノーマルも回転させる
+# オブジェクトの全頂点を回転させて、ノーマルも回転させる
 ## 角度を一律に与える場合
 ### Z軸回転のサンプル
 ```c#
@@ -46,6 +46,24 @@ vector4 q=quaternion(angle,vect);
 
 //---set vector to position ---
 vector pos=v@P-offs;
+vector v=qrotate(q,pos);
+v@P=v;
+```
+```c#
+//--- rotation value ---
+float angle=radians(@Frame);
+
+//---set rotatin pivot ---
+vector pivot= set(2,0,0);
+
+//---set rotatin axsis ---
+vector vect=set(0,0,1);
+
+//---get quaternion ---
+vector4 q=quaternion(angle,vect);
+
+//---set vector to position ---
+vector pos=v@P-pivot;
 vector v=qrotate(q,pos);
 v@P=v;
 ```
