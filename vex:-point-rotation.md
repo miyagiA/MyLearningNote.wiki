@@ -1,5 +1,19 @@
 # オブジェクトの全頂点を回転させて、ノーマルも回転させる
 ## 角度を一律に与える場合
+
+1.1 クーオータニオンの設定  
+     vector4 q=quaternion(回転量,回転軸);
+2.1 回転   
+     vector v=qrotate(q,頂点座標);
+3.1 頂点座標に vを代入
+     頂点座標=v
+
+2.2 ピボット毎にオフセットする場合
+     vector v=qrotate(q,頂点座標-ピボット座標);
+3.1 頂点座標に vを代入
+     頂点座標=v+ピボット座標
+
+
 ### Z軸回転のサンプル
 ```c#
 //--- rot value ---
@@ -67,4 +81,20 @@ vector4 q=quaternion(angle,vect);
 vector pos=v@P-pivot;
 vector v=qrotate(q,pos);
 v@P=v;
+```
+### 複数のピボットと回転軸に沿ってクオータニオンでのPoint座標回転
+```c#
+//--- rotation value ---
+float angle=radians(@Frame);
+//---set rotatin pivot ---
+vector pivot=v@CdCnt;
+//---set rotatin axsis ---
+vector vect=set(1,0,0);
+//---get quaternion ---
+vector4 q=quaternion(angle,vect);
+//---set vector to position ---
+vector pos=v@P-pivot;
+vector v=qrotate(q,pos);
+//v.x=0;
+v@P=v+pivot;
 ```
