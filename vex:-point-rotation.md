@@ -46,9 +46,6 @@ v@P=VDp;
 
 ### 頂点ノーマルを回転軸に沿ってクオータニオンでのPoint座標回転
 ```c#
-//--- if offset x=2 ---
-vector offs=set(2,0,0);
-
 //--- rotation value ---
 float angle=radians(@Frame);
 
@@ -58,6 +55,8 @@ vector vect=v@N;
 //---get quaternion ---
 vector4 q=quaternion(angle,vect);
 
+//--- if offset x=2 ---
+vector offs=set(2,0,0);
 //---set vector to position ---
 vector pos=v@P-offs;
 vector v=qrotate(q,pos);
@@ -96,6 +95,5 @@ vector pivot=v@CdCnt;
 //---set vector to position ---
 vector pos=v@P-pivot;
 vector v=qrotate(q,pos);
-//v.x=0;
 v@P=v+pivot;
 ```
