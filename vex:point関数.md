@@ -74,8 +74,18 @@ int [] nearpoints(<geometry>geometry, string ptgroup, vector pt, float maxdist, 
 ## 加工
 ### ポイントの追加
 ```c#
-//何もないところに生成する場合は、RunOver設定をNumberに変える必要があるかも。
+//何もないところに生成する場合は、RunOver設定をNumberに変える必要がある。
+//geoself()は0でも良い。
+int pt= addpoint(geoself(),{0,0,0});
 
+//もしくはetailに変えてforで処理する必要がある。
+int num=chi("num");
+for(int i=0;i<num;i++)
+{
+    int pt= addpoint(geoself(),{0,0,0});
+}
+
+//　↓↓↓　リファレンスの情報
 int pt=addpoint(0,set(0,0,0));
 //与えられた座標にポイントを追加する。
 //第一引数はジオメトリ番号。　第二引数の座標は　Vectorで set(x,y,z) の書式が必要。
