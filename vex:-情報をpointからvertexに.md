@@ -1,6 +1,6 @@
 # attrib move poitn to vertex 
 
-Houdini export Alenbic(ABC) vertexColorRGBA
+## Houdini export Alenbic(ABC) vertexColorRGBA
 
 already pointattrib have v@Cd ando f@Alpha
 
