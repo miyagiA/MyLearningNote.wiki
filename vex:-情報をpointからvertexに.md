@@ -1,3 +1,9 @@
+# attrib move poitn to vertex 
+
+Houdini export Alenbic(ABC) vertexColorRGBA
+
+already pointattrib have v@Cd ando f@Alpha
+
 vertexwrangle 
 ```c#
 vector cd3 =pointattrib(0,"Cd",@ptnum,1);
