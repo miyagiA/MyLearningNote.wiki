@@ -4,7 +4,7 @@
      * [[vexまとめ]]
        * [[vex:point関数]]
        * [[vex:AttributeToMaya]]
-       * [[vex: 情報をpointからvertexに]]    
+       * [[vex:情報をpointからvertexに]]    
      * [[vex:sample]]
        * [[vex: point rotation]]   
        * [[vex: add point center]]     
