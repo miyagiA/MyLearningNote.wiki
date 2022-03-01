@@ -84,7 +84,6 @@ v@P=v;
 ### 複数のピボットと回転軸に沿ってクオータニオンでのPoint座標＆ノーマル回転
 ```c#
 //--- rotation value ---
-//--- rotation value ---
 float angle=radians(@Frame);
 //---set rotatin axsis ---
 vector vect=set(1,0,0);
