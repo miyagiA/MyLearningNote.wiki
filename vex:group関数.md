@@ -1,6 +1,6 @@
   ```c#
-  int bourdary=inpointgroup(0, "boundary",@ptnum);
-// int  inpointgroup(<geometry>geometry, string groupname, int pointnum)
-//int a=inprimgroup()
-//int a=invertexgroup()
+int bourdary=inpointgroup(0, "boundary",@ptnum);
+// int n= inpointgroup(<geometry>geometry, string groupname, int pointnum)
+int n=inprimgroup(0, "boundary",@ptnum)
+int n=invertexgroup(0, "boundary",@ptnum)
   ```
