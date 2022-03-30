@@ -1,0 +1,1 @@
+    int bourdary=inpointgroup(0, "boundary",i);
