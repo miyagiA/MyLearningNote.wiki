@@ -2,6 +2,7 @@
   * [[houdini]]
      * [[file path]]
      * [[vexまとめ]]
+       * [[vex:group関数]]
        * [[vex:point関数]]
        * [[vex:AttributeToMaya]]
        * [[vex: 情報をpoint等からvertex等に]] 
