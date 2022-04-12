@@ -72,13 +72,13 @@ int [] nearpoints(<geometry>geometry, string ptgroup, vector pt, float maxdist, 
 
 ```
 ## 加工
-### ポイントの追加
+### ポイントの追加    RunOver=Number or DetailWrangle
 ```c#
 //何もないところに生成する場合は、RunOver設定をNumberに変える必要がある。
 //geoself()は0でも良い。
 int pt= addpoint(geoself(),{0,0,0});
 
-//もしくはetailに変えてforで処理する必要がある。
+//もしくはDetailに変えてforで処理する必要がある。
 int num=chi("num");
 for(int i=0;i<num;i++)
 {
