@@ -89,7 +89,7 @@ for(int i=0;i<num;i++)
 int pt=addpoint(0,set(0,0,0));
 //与えられた座標にポイントを追加する。
 //第一引数はジオメトリ番号。　第二引数の座標は　Vectorで set(x,y,z) の書式が必要。
-int  addpoint(int geohandle, int point_number)
+int  addpoint(int geohandle, int point_number) //ポイント番号の場合は同じ座標に点が作られる
 int  addpoint(int geohandle, vector pos)
 
 ```
