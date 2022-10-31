@@ -1,3 +1,4 @@
+```c#
 //required between arguments ";"
 float add2num(float num1;float num2){return num1+num2;}
 f@a2n=add2num(@ptnum,10.1);
@@ -10,7 +11,8 @@ int ar[]={1,1,2,3,56,5};
 i[]@ar2=ar;
 
 vector an_array[] = { {1, 2, 3}, {2, 3, 4}, {4, 5, 6} };
-
+```
+```c#
  //---array type functions---
 // need function keyword,to avoid ambiguity, When using an array
 function vector[] rgb_array(){return { {1, 0, 0}, {0, 2, 0}, {0, 0, 3} };}
@@ -35,8 +37,8 @@ function int[] for_array(int array0[];int array1[])
 int ar0[]={1,2,3};
 int ar1[]={5,6,7};
 i[]@arryFuncTest=for_array(ar0,ar1);
-
-
+```
+```c#
 //---String composition function---
 
 string addString(string s0;string s1)
@@ -51,5 +53,6 @@ string @st="Houdini";
 @st+=addString(s0,s1);
 //Characters "Dlc " cannot be passed directly to arguments
 //@st2=addString(s0,"Dlc");
+```
 
 
