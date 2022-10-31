@@ -1,9 +1,11 @@
+# Array
+##  New Array
 ```c#
+//---array types---
 //required between arguments ";"
 float add2num(float num1;float num2){return num1+num2;}
 f@a2n=add2num(@ptnum,10.1);
 
-//---array types---
 // datatype + Variable name + [] ={,,,};
 int ar[]={1,1,2,3,56,5};
 //If you want to publish attributes, When using an array
@@ -12,6 +14,7 @@ i[]@ar2=ar;
 
 vector an_array[] = { {1, 2, 3}, {2, 3, 4}, {4, 5, 6} };
 ```
+## Array Function
 ```c#
  //---array type functions---
 // need function keyword,to avoid ambiguity, When using an array
@@ -38,6 +41,7 @@ int ar0[]={1,2,3};
 int ar1[]={5,6,7};
 i[]@arryFuncTest=for_array(ar0,ar1);
 ```
+# String
 ```c#
 //---String composition function---
 
