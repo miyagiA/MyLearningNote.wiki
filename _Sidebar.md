@@ -7,6 +7,7 @@
        * [[vex:AttributeToMaya]]
        * [[vex: 情報をpoint等からvertex等に]] 
        * [[vex: ConvexEdgeGroup]] 
+       * [[vex: ConvexEdgeGroup by function]] 
        * [[vex: array and arrayFunction,stringFunction]] 
      * [[vex:sample]]
        * [[vex: point rotation]]   
