@@ -1,4 +1,4 @@
-'''c#
+```c#
 //プリミティブに含まれるポイントIDの配列を取得
 i[]@primPts=primpoints(0,@primnum);
 /*for(int i=0;i<len(@primPts);i++)
@@ -95,4 +95,4 @@ if(len(@edgeFace2)==2)
     setEdgeGroupType(dotCenters,ConvexThres,ConcaveThres,@primPts[0],@primPts[2]);  
 }
 else if(len(@edgeFace2)!=2 ){setedgegroup(0,"BorderEdge",@primPts[0],@primPts[2],1);}
-'''
+```
