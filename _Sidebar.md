@@ -9,6 +9,7 @@
        * [[vex: ConvexEdgeGroup]] 
        * [[vex: ConvexEdgeGroup by function]] 
        * [[vex: array and arrayFunction,stringFunction]] 
+       * [[vex: array,set,{},()]] 
      * [[vex:sample]]
        * [[vex: point rotation]]   
        * [[vex: add point center]]     
