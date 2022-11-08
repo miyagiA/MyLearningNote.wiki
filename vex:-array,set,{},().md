@@ -11,7 +11,9 @@ float  f[] = float[](array(1, 2, s, t, length(P-L), length(N)));
 v[]@v_array=array(set(0,1,0)); //no problem
 v[]@v_array2=array({0,1,0}); //no problem
 v[]@v_array3={set(0,1,0)}; //bad code
+```
 
+```c#
 vector a = {0,0,0};
 vector b = {1,1,1};
 vector c = {2,2,2};
