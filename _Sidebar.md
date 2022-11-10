@@ -11,6 +11,7 @@
        * [[vex: array and arrayFunction,stringFunction]] 
        * [[vex: array,set,{},()]] 
      * [[vex: attrb wrangle]] 
+       * [[vex: primitive]] 
        * [[vex: hedge]] 
      * [[vex:sample]]
        * [[vex: point rotation]]   
