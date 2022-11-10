@@ -10,7 +10,7 @@
        * [[vex: ConvexEdgeGroup by function]] 
        * [[vex: array and arrayFunction,stringFunction]] 
        * [[vex: array,set,{},()]] 
-     * [[vex: hedge]] 
+     * [[vex: attrb wrangle]] 
        * [[vex: hedge]] 
      * [[vex:sample]]
        * [[vex: point rotation]]   
