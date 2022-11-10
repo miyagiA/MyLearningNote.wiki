@@ -1,4 +1,4 @@
-Detail Wrangle
+# Detail Wrangle
 ```c#
 int hedge=chi("hedge_num");
 int point=chi("point_num");
