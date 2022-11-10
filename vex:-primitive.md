@@ -51,18 +51,14 @@ i@has_primattrib_0=hasprimattrib(0,"hoge");
 /*removeprim(0,2,0);
 removeprim(0,4,0);*/
 
-
+//-----------------------------------
 //[]primintrinsic=primintrinsic();
-
 /*
 addprim
-
-
 
 curvearclen
 
 hasprimattrib
-
 
 inprimgroup
 
@@ -84,8 +80,6 @@ primfind
 primuv
 primuvconvert
 primvertices
-
-
 
 setprimgroup
 setprimintrinsic
