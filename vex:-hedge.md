@@ -1,4 +1,4 @@
-'''c#
+```c#
 int hedge=chi("hedge_num");
 int point=chi("point_num");
 int point1=chi("point1_num");
@@ -64,4 +64,4 @@ i@hedge_of_vertex=vertexhedge(0,vertex);
 
 //プリミティブに含まれているハーフエッジの 1つ を返します。
 i@hedge_of_prim=primhedge(0,primitive);
-'''
+```
