@@ -12,6 +12,7 @@
        * [[vex: array,set,{},()]] 
      * [[vex: attrb wrangle]] 
        * [[vex: primitive]] 
+       * [[vex: point]] 
        * [[vex: hedge]] 
      * [[vex:sample]]
        * [[vex: point rotation]]   
