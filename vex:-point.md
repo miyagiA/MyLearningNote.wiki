@@ -59,8 +59,7 @@ pointattribsize
 pointattribtype
 pointattribtypeinfo
 pointvertices
-primpoint
-primpoints
+
 ptransform
 
 setpointattrib
