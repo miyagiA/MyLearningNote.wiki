@@ -10,6 +10,7 @@
        * [[vex: ConvexEdgeGroup by function]] 
        * [[vex: array and arrayFunction,stringFunction]] 
        * [[vex: array,set,{},()]] 
+       * [[vex: array and vector]] 
      * [[vex: attrb wrangle]] 
        * [[vex: primitive]] 
        * [[vex: point]] 
