@@ -12,3 +12,26 @@ v@getVector=@vectArray[1];
 v@getVector2=v[]@vectArray[1];
 //型記号[]@変数名[id]　すべて書かないと値が取得できない！！
 ```
+
+```c#
+vector pos=point(0,"P",@ptnum);
+i[]@nearP=nearpoints(0,pos,0.1);
+
+v[]@nearPv;//この変数に要素を追加してゆくとき・・・
+
+for(int i=0; i<len(@nearP);i++)
+{
+ int nbp=neighbour(0,@nearP[i],0);
+ vector p0=point(0,"P",@nearP[i]);
+ vector p1=point(0,"P",nbp);
+ append(v[]@nearPv,p1-p0);
+}
+
+for(int i=0; i<len(@nearP);i++)
+{
+ int nbp=neighbour(0,@nearP[i],0);
+ vector p0=point(0,"P",@nearP[i]);
+ vector p1=point(0,"P",nbp);
+ v@nearPv[i]=p1-p0;
+}
+```
