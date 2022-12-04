@@ -1,3 +1,17 @@
+# quaternion()
+## vector4  quaternion(matrix3 rotations)
+```C#
+//まだためしてない
+//quaternion()----------------------------------------------
+//●vector4  quaternion(matrix3 rotations)
+//vector4  quaternion(float angle, vector axis)
+//vector4  quaternion(vector angleaxis)
+//vector  quaterniontoeuler(vector4 orient, int order)
+//----------------------------------------------------------
+```
+## vector  quaterniontoeuler(vector4 orient, int order)
+* 比較的理解しやすい。
+* order　は書式が決まっていて普通は、XFORM_XYZ　のような書き方で良さそう。
 ```C#
 //This means the same value as "transform" node "rotation".v@rot=chv("rot");
 
@@ -19,6 +33,8 @@ v@P=qrotate(quat,@P);
 //●vector  quaterniontoeuler(vector4 orient, int order)
 //----------------------------------------------------------
 ```
+## vector4  quaternion(float angle, vector axis)
+* 軸毎に回転させるならこの書き方は冗長だがわかりやすい。
 ```C#
 //This means the same value as "transform" node "rotation".
 v@rot=chv("rot");
@@ -43,6 +59,9 @@ v@P=qrotate(quat,@P);
 //vector  quaterniontoeuler(vector4 orient, int order)
 //----------------------------------------------------------
 ```
+## vector4  quaternion(vector angleaxis)
+* どういうルールで動いているのか、理解できなかった・・・
+* 引数を一つのベクトルしかとらないので、Lookatのような動きかと思ったがそうでもない。
 ```C#
 //This means the same value as "transform" node "rotation".
 v@rot=chv("rot");
@@ -60,6 +79,4 @@ v@P=qrotate(quat,@P);
 //●vector4  quaternion(vector angleaxis)
 //vector  quaterniontoeuler(vector4 orient, int order)
 //----------------------------------------------------------
-```
-```C#
 ```
