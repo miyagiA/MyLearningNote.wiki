@@ -11,6 +11,7 @@
        * [[vex: array and arrayFunction,stringFunction]] 
        * [[vex: array,set,{},()]] 
        * [[vex: array and vector]] 
+       * [[vex: quaternion function]] 
      * [[vex: attrb wrangle]] 
        * [[vex: primitive]] 
        * [[vex: point]] 
