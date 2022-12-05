@@ -56,7 +56,7 @@ vector4 quat =quaternion(v@rotR);
 v@P=qrotate(quat,@P);
 ```
 # eulertoquaternion()
-## vector  quaterniontoeuler(vector4 orient, int order)
+vector4  eulertoquaternion(vector rotations, int order)
 * ワールド空間のXYZどの順番で回転するのか？と考えると比較的理解しやすい。
 * order　は書式が決まっていて普通は、XFORM_XYZ　のような書き方で良さそう。
 ```C#
@@ -79,6 +79,5 @@ v@rotR=radians(v@rot);
 vector4 quat = eulertoquaternion(v@rotR,XFORM_XYZ);
 
 //Returns the vector 2rdInput rotated by the given quaternion .
-//vector4  eulertoquaternion(vector rotations, int order)
 v@P=qrotate(quat,@P);
 ```
