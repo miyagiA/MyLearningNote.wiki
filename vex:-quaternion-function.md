@@ -9,7 +9,8 @@ vector4  quaternion(float angle, vector axis)
 vector4  quaternion(vector angleaxis)
 //角度/軸の組み合わせからクォータニオンを表現したvector4を作成します。
 //ここには、正規化した回転軸と回転角度(ラジアン)を乗算した値を指定します。
-//以前は、回転ベクトルを受け取る4番目のバージョンの関数がありましたが、eulertoquaternionに名前が変わり、今ではラジアンを受け取ります。
+//以前は、回転ベクトルを受け取る4番目のバージョンの関数がありましたが、
+//eulertoquaternionに名前が変わり、今ではラジアンを受け取ります。
 //----------------------------------------------------------
 ```
 ## vector4  quaternion(matrix3 rotations)
