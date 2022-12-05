@@ -68,8 +68,8 @@ vector4  eulertoquaternion(vector rotations, int order)
 //----------------------------------------------------------
 ```
 ```C#
-//This means the same value as "transform" node "rotation".v@rot=chv("rot");
-
+//This means the same value as "transform" node "rotation".
+v@rot=chv("rot");
 v@rotR=radians(v@rot);
 
 //Get a quaternion with two inputs.
