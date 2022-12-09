@@ -165,14 +165,117 @@ vector v2=mat*v;
 v@v1=v1;
 v@v2=v2;
 ```
+## translation
 ```c#
+// vector*matrix  
+//translate(matrix mat,vector move);
 
+//             [1,0,0,0]
+// [x,y,z,1] * [0,1,0,0] = [x+a,y+b,z+c,1]
+//             [0,0,1,0]
+//             [a,b,c,1]
+// x calc.... x*1+y*0+z*0+1*a=x+a
+
+vector move= chv("move");
+
+matrix mat=ident();
+translate(mat,move);
+@P*=mat;
+//@P=@P+mat; // "vector + matrix" error!! must use multiply.
 ```
+## scaling
 ```c#
+// vector*matrix  
+//scale matrix 
+//             [a,0,0,0]
+// [x,y,z,1] * [0,b,0,0] = [ax,by,cz,1]
+//             [0,0,c,0]
+//             [0,0,0,1]
+// x calc.... x*a+y*0+z*0+1*0=ax
+vector scale= chv("scale");
 
+matrix mat=ident();
+scale(mat,scale);
+@P*=mat;
+//@P=@P+mat; // "vector + matrix" error!! must use multiply.
 ```
+## translate3type_localRotation
 ```c#
+matrix mat=ident();
 
+float ang=radians(chf("angle"));
+vector axis=set(0,1,0);
+vector move=set(chf("move"),0,0);
+vector scale=set(chf("scale"),1,1);
+
+scale(mat,scale);
+rotate(mat,ang,axis);
+translate(mat,move);
+
+@P*=mat;
+```
+## rotation_per_axis
+```c#
+// vector*matrix  
+//rotation matrix 
+
+//             X axsis rotation      Y axsis rotation     Z axsis rotation 
+//---------------------------------------------------------------------------------
+//             [1 ,0    ,0     ,0]   [cosB  ,0 ,sinB ,0]   [cosY  ,-sinY ,0 ,0]
+// [x,y,z,1] * [0 ,cosA ,-sinA ,0] * [0     ,1 ,0    ,0] * [sinY  ,cosY  ,0 ,0]
+//             [0 ,sinA ,cosA  ,0]   [-sinB ,0 ,cosB ,0]   [0     ,0     ,1 ,0]
+//             [0 ,0    ,0     ,1]   [0     ,0 ,0    ,1]   [0     ,0     ,0 ,1]
+//---------------------------------------------------------------------------------
+
+
+matrix mat=ident();
+
+vector ang=radians(chv("angle"));
+vector axisX=set(1,0,0);
+vector axisY=set(0,1,0);
+vector axisZ=set(0,0,1);
+rotate(mat,ang.x,axisX);
+rotate(mat,ang.y,axisY);
+rotate(mat,ang.z,axisZ);
+@P*=mat;
+
+//@P=@P+mat; // "vector + matrix" error!! must use multiply.
+```
+## translate3type_woldRotation
+```c#
+matrix mat=ident();
+
+float ang=radians(chf("angle"));
+vector axis=set(0,1,0);
+vector move=set(chf("move"),0,0);
+vector scale=set(chf("scale"),1,1);
+
+translate(mat,move);
+scale(mat,scale);
+rotate(mat,ang,axis);
+
+@P*=mat;
+```
+## rotation_axis_by_other_line
+```c#
+// vector*matrix  
+//rotation matrix 
+
+//             X axsis rotation      Y axsis rotation     Z axsis rotation 
+//---------------------------------------------------------------------------------
+//             [1 ,0    ,0     ,0]   [cosB  ,0 ,sinB ,0]   [cosY  ,-sinY ,0 ,0]
+// [x,y,z,1] * [0 ,cosA ,-sinA ,0] * [0     ,1 ,0    ,0] * [sinY  ,cosY  ,0 ,0]
+//             [0 ,sinA ,cosA  ,0]   [-sinB ,0 ,cosB ,0]   [0     ,0     ,1 ,0]
+//             [0 ,0    ,0     ,1]   [0     ,0 ,0    ,1]   [0     ,0     ,0 ,1]
+//---------------------------------------------------------------------------------
+
+vector axis=point(1,"P",1);
+float ang=radians(chf("angle"));
+
+matrix mat=ident();
+rotate(mat,ang,axis);
+@P*=mat;
+//@P=@P+mat; // "vector + matrix" error!! must use multiply.
 ```
 ```c#
 
