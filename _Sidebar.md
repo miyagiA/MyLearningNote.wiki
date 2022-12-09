@@ -12,6 +12,7 @@
        * [[vex: array,set,{},()]] 
        * [[vex: array and vector]] 
        * [[vex: quaternion function]] 
+       * [[vex: quaternion function test case]] 
        * [[vex: Matrix and their function]] 
      * [[vex: attrb wrangle]] 
        * [[vex: primitive]] 
