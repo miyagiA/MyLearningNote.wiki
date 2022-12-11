@@ -14,6 +14,7 @@
        * [[vex: quaternion function]] 
        * [[vex: quaternion function test case]] 
        * [[vex: Matrix and their function]] 
+       * [[vex: 三角関数]] 
      * [[vex: attrb wrangle]] 
        * [[vex: primitive]] 
        * [[vex: point]] 
