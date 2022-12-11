@@ -1,4 +1,4 @@
-float atan2(float y, float x)
+## float atan2(float y, float x)
 ```c#
 //前提{0,1,2}のポイントを持つラインをインプット
 
