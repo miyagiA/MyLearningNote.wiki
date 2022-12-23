@@ -4,6 +4,7 @@
      * [[vexまとめ]]
        * [[vex:group関数]]
        * [[vex:point関数]]
+       * [[vex:edge関数]]
        * [[vex:AttributeToMaya]]
        * [[vex: 情報をpoint等からvertex等に]] 
        * [[vex: ConvexEdgeGroup]] 
